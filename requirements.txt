@@ -1,0 +1,20 @@
+# Web server
+fastapi>=0.115
+uvicorn[standard]>=0.30
+
+# Claude API
+anthropic>=2.0
+
+# Identity
+pyjwt>=2.8
+
+# Database (shared MongoDB with the Deligo app)
+motor>=3.5
+pymongo>=4.8
+
+# Validation and HTML sanitizing
+pydantic>=2.7
+pydantic-settings>=2.3
+nh3>=0.2
+
+loguru>=0.7
