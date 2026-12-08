@@ -26,6 +26,9 @@ python -m seller_assistant.devtoken --role seller --sub <userId> --seller-id <se
 
 Tests: `pip install -r requirements-dev.txt && pytest`.
 
+Docker: `docker build -t deligo-seller-assistant . && docker run --env-file .env -p 8006:8006 deligo-seller-assistant`.
+The production stack is in the deligo repo under `deploy/`.
+
 ## How a draft is made
 
 1. **Category.** The seller's chosen category wins. Otherwise Claude Haiku picks one id from
