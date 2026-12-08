@@ -24,8 +24,10 @@ def test_quantiles():
 
 
 def test_effective_price_uses_discount():
-    assert prod(1, 1000, discount=20).effective_price == 800
-    assert prod(1, 1000, discount=150).effective_price == 0
+    # discount is rupees off the price
+    assert prod(1, 1000, discount=20).effective_price == 980
+    assert prod(1, 1000, discount=150).effective_price == 850
+    assert prod(1, 1000, discount=1500).effective_price == 0
 
 
 def test_outliers_removed():

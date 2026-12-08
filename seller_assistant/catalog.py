@@ -31,8 +31,8 @@ class CatalogProduct:
 
     @property
     def effective_price(self) -> float:
-        d = min(max(self.discount, 0.0), 100.0)
-        return round(self.price * (1 - d / 100), 2)
+        # Deligo stores `discount` as a rupee amount off the price (cart and checkout use price - discount)
+        return round(max(self.price - max(self.discount, 0.0), 0.0), 2)
 
 
 def to_object_id(value: Optional[str]) -> Optional[ObjectId]:
